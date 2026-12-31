@@ -1,0 +1,45 @@
+{
+  "name": "escpos-snapshot",
+  "version": "0.1.0",
+  "description": "Test ESC/POS receipts without a printer: readable snapshots, plus checks for wrapped lines, broken currency symbols and bad cuts.",
+  "keywords": [
+    "escpos",
+    "esc-pos",
+    "receipt",
+    "thermal-printer",
+    "pos",
+    "epos",
+    "testing",
+    "snapshot"
+  ],
+  "license": "MIT",
+  "author": "Shudhanshu Dwivedi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shudh1999/escpos-snapshot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Shudh1999/escpos-snapshot/issues"
+  },
+  "homepage": "https://github.com/Shudh1999/escpos-snapshot#readme",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "bin": {
+    "escpos-snapshot": "bin/cli.js"
+  },
+  "files": [
+    "src",
+    "bin"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "@point-of-sale/receipt-printer-encoder": "^4.0.1",
+    "node-thermal-printer": "^4.7.0",
+    "typescript": "^7.1.2"
+  }
+}
